@@ -15,8 +15,6 @@ Doch die Restbook-App zeigt nicht nur passiv alles über Ihr Restaurant an. Sie 
  
 Für Sie als Besitzer ist das Betreiben der App ganz einfach. Alle Inhalte wie Öffnungszeiten, Fotos oder Neuigkeiten kommen direkt von Facebook. Sie pflegen Ihre Facebook-Seite wie gewohnt und Ihre App informiert Ihre Gäste ohne dass Sie auch nur einen Handschlag mehr tun müssen.
  
-[https://www.restbook-app.com](https://www.restbook-app.com)
- 
 <br>
 <br>
 <br>

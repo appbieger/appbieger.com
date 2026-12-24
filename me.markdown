@@ -27,7 +27,7 @@ Ich bin im Mai 1982 geboren und lebe in Reith.
 <br>
 <div>
 <div> 
-<img src="./assets/img/pdf.png" class=" float-left"  style="  margin-right:10px;" alt="Stephan Tomforde">
+<img src="./assets/img/pdf.png" class=" float-left"  style="  margin-right:10px;" alt="">
  
 </div>
 <div>

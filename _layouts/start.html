@@ -26,7 +26,7 @@ layout: default
 
       <div style="margin-top: 20px; margin-bottom: 20px;" >
        
-        <img src="{{ menue.image | prepend: '/assets/img/' | relative_url }}" alt="..." class="">
+        <img src="{{ menue.image | prepend: '/assets/img/' | relative_url }}" alt="{{ menue.name | escape }}" class="">
       </div>
       <div style="margin-top: 20px; margin-bottom: 20px;" >
         <h3> {{ menue.name }}</h3>

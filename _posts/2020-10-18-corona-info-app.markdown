@@ -17,8 +17,6 @@ Betreibe möchten und müssen Ihre Mitarbeiter aktiv vor dem Coronavirus schütz
 
 Jedoch ändert sich täglich die Corona Lage und damit auch die Notwendigkeit, dass der Mitarbeiter sich und sein Verhalten an die Lage anpasst. Bei überschreiben Bestimmer RKI Inzidenz Werte im Landkreis, muss der Mitarbeiter z. B. im Homeoffice arbeiten oder darf bestimmte Bereiche des Betriebes nur unter bestimmten Regeln betreten. 
 
-Damit diese Regel schnell und Transparent dem Mitarbeiter zur Verfügung steht, kann jetzt jeder Betrieb eine eigene Corona Info App seine Mitarbeitern zur Verfügung stellen:
-
-Direkte Infos über die App: [Corona Info App](https://coronainfoapp.net)
+Damit diese Regel schnell und Transparent dem Mitarbeiter zur Verfügung steht, kann jetzt jeder Betrieb eine eigene Corona Info App seine Mitarbeitern zur Verfügung stellen.
 
 Für Details können Sie mich unter.  [stephan@appbieger.com](mailto:stephan@appbieger.com?subject=CoronaApp)  Kontaktieren.

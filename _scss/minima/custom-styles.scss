@@ -1,2 +1,14 @@
 // Placeholder to allow defining custom styles that override everything else.
 // (Use `_sass/minima/custom-variables.scss` to override variable defaults)
+
+// Auf schmalen Bildschirmen stehen Bilder ueber dem Text statt daneben.
+// !important ist noetig, weil Bootstrap und die Inline-Styles sonst gewinnen.
+@media (max-width: 767.98px) {
+  .post-content img.float-right,
+  .post-list img.float-right {
+    display: block;
+    float: none !important;
+    max-width: 100%;
+    margin: 0 auto 20px !important;
+  }
+}

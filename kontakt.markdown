@@ -17,11 +17,11 @@ description: "Anfragen an AppBieger – per Formular, E-Mail oder Telefon. Steph
   </div>
   <div class="form-group">
     <label for="email">E-Mail Adresse  </label>
-    <input type="email" name="_replyto" class="form-control" id="email" placeholder="">
+    <input type="email" name="_replyto" class="form-control" id="email" placeholder="" required>
    </div>
    <div class="form-group">
      <label for="message">Nachricht  </label>
-     <textarea class="form-control" name="message" id="message" rows="3"></textarea>
+     <textarea class="form-control" name="message" id="message" rows="3" required></textarea>
    </div>
    <button type="submit" class="btn btn-primary">Senden</button>
    </form>
@@ -37,6 +37,6 @@ description: "Anfragen an AppBieger – per Formular, E-Mail oder Telefon. Steph
  <br>
  <br>
  <div class='appbiegr-footnote'>
- Mit dem Absenden dieses Formulars erklären Sie sich damit einverstanden, dass wir Ihre Angaben für die Beantwortung Ihrer Anfrage bzw. Kontaktaufnahme verwenden. Eine Weitergabe an Dritte findet nicht statt sofern dies nicht auf Grund geltender Datenschutzvorschriften gerechtfertigt ist oder wir dazu gesetzlich verpflichtet sind. Sie können diese erteilte Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen. Im Falle des Widerrufs werden Ihre personenbezogenen Daten umgehend gelöscht.
-Sonst werden Ihre Daten gelöscht, wenn wir Ihre Anfrage bearbeitet haben oder der Zweck der Speicherung entfällt. Sie können sich jederzeit über die zu Ihrer Person gespeicherten Daten informieren. Weitere Informationen zum Datenschutz finden Sie in der Datenschutzerklärung dieser Webseite.
+ Mit dem Absenden dieses Formulars erklären Sie sich damit einverstanden, dass wir Ihre Angaben für die Beantwortung Ihrer Anfrage bzw. Kontaktaufnahme verwenden. Das Formular wird über den Dienst Formspree (Formspree, Inc., USA) übermittelt, der Ihre Angaben per E-Mail an mich weiterleitet. Eine darüber hinausgehende Weitergabe an Dritte findet nicht statt, sofern dies nicht auf Grund geltender Datenschutzvorschriften gerechtfertigt ist oder wir dazu gesetzlich verpflichtet sind. Sie können diese erteilte Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen. Im Falle des Widerrufs werden Ihre personenbezogenen Daten umgehend gelöscht.
+Sonst werden Ihre Daten gelöscht, wenn wir Ihre Anfrage bearbeitet haben oder der Zweck der Speicherung entfällt. Sie können sich jederzeit über die zu Ihrer Person gespeicherten Daten informieren. Weitere Informationen zum Datenschutz finden Sie in der <a href="/datenschutz">Datenschutzerklärung</a> dieser Webseite.
  </div>
